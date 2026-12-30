@@ -1,0 +1,72 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 8,
+    "margin-bottom": 0,
+    "margin-left": 430,
+    "margin-right": 430,
+    "spacing": 0,
+
+    "modules-left": [
+        "ext/workspaces"
+    ],
+    "modules-center": [
+        "clock#time",
+        "clock#date"
+    ],
+    "modules-right": [
+        "network",
+        "memory",
+        "custom/lang",
+        "battery"
+    ],
+
+    "ext/workspaces": {
+        "format": "{name}",
+        "on-click": "activate",
+        "ignore-hidden": true,
+        "sort-by-id": true,
+        "persistent-workspaces": {
+            "*": 5
+        }
+    },
+
+    "clock#time": {
+        "format": "{:%H:%M}",
+        "tooltip": false
+    },
+
+    "clock#date": {
+        "format": "{:%d.%m.%Y}",
+        "tooltip-format": "<tt>{calendar}</tt>"
+    },
+
+    "network": {
+        "format-wifi": "  {essid:.12}",
+        "format-ethernet": "  ETH",
+        "format-disconnected": "  OFF",
+        "tooltip-format": "{ifname} ({signalStrength}%)"
+    },
+
+    "memory": {
+        "format": "  {percentage}%",
+        "interval": 2
+    },
+
+    "custom/lang": {
+        "exec": "mmsg get keyboardlayout | awk '{print (tolower($0) ~ /rus/ ? \"ru\" : \"us\")}'",
+        "interval": 1,
+        "format": "  {}"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 25,
+            "critical": 10
+        },
+        "format": "{icon}  {capacity}%",
+        "format-charging": "  {capacity}%",
+        "format-icons": ["", "", "", "", ""]
+    }
+}

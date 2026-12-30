@@ -1,0 +1,70 @@
+# Монохромная графитовая тема под обои со Статуей Свободы
+
+# Основной фон и текст
+theme[main_bg]="#1b1b1d"
+theme[main_fg]="#e4e4e6"
+
+# Заголовки блоков и подсветка горячих клавиш
+theme[title]="#f5f5f7"
+theme[hi_fg]="#ffffff"
+
+# Выделенный процесс в списке
+theme[selected_bg]="#45454a"
+theme[selected_fg]="#f5f5f7"
+
+# Неактивный текст и подписи графиков
+theme[inactive_fg]="#6c6c72"
+theme[graph_text]="#9e9ea4"
+theme[meter_bg]="#2e2e32"
+
+# Вспомогательный текст в списке процессов
+theme[proc_misc]="#b8b8be"
+
+# Рамки блоков (CPU, Memory, Network, Processes)
+theme[cpu_box]="#626268"
+theme[mem_box]="#58585e"
+theme[net_box]="#525257"
+theme[proc_box]="#6c6c72"
+theme[div_line]="#38383d"
+
+# Градиент температуры
+theme[temp_start]="#7c7c82"
+theme[temp_mid]="#b8b8be"
+theme[temp_end]="#f5f5f7"
+
+# Градиент загрузки CPU
+theme[cpu_start]="#6e6e75"
+theme[cpu_mid]="#b0b0b6"
+theme[cpu_end]="#f5f5f7"
+
+# Градиенты памяти и дисков
+theme[free_start]="#4a4a50"
+theme[free_mid]="#68686f"
+theme[free_end]="#8a8a90"
+
+theme[cached_start]="#626268"
+theme[cached_mid]="#8a8a90"
+theme[cached_end]="#b8b8be"
+
+theme[available_start]="#7c7c82"
+theme[available_mid]="#a4a4aa"
+theme[available_end]="#dcdce0"
+
+theme[used_start]="#96969c"
+theme[used_mid]="#c8c8cc"
+theme[used_end]="#f5f5f7"
+
+# Градиенты сети (скачивание / отдача)
+theme[download_start]="#6e6e75"
+theme[download_mid]="#aeaeb4"
+theme[download_end]="#ececf0"
+
+theme[upload_start]="#525257"
+theme[upload_mid]="#8a8a90"
+theme[upload_end]="#c8c8cc"
+
+# Градиент загрузки процессов
+theme[process_start]="#7c7c82"
+theme[process_mid]="#b8b8be"
+theme[process_end]="#f5f5f7"
+
